@@ -1,0 +1,15 @@
+# Local config (do not commit secrets)
+config.php
+
+# Data generated locally
+data/experiment.sqlite
+data/__export*.csv
+
+# Keep data folder but ignore everything else inside it
+data/*
+!data/.gitkeep
+!data/README_DATA_FOLDER.txt
+
+# OS noise
+.DS_Store
+Thumbs.db
